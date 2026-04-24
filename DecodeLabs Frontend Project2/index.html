@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>DecodeLabs Project 2 | Responsive Web Layout</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+
+    <!--  HEADER  -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>Decode<span>Labs</span></h1>
+                    <p class="logo-tag">Frontend Development</p>
+                </div>
+
+                <!-- Hamburger Menu Button  -->
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+
+                <!-- Navigation Menu -->
+                <div class="nav-menu" id="navMenu">
+                    <nav>
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#features">Features</a></li>
+                            <li><a href="#breakpoints">Breakpoints</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!--  HERO SECTION  -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-mobile-alt"></i> Project 2
+                </div>
+                <h1>Responsive <span>Web Layout</span></h1>
+                <p>Content is Like Water — It flows everywhere. Master the art of fluid design with CSS Media Queries.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#features" class="btn btn-primary">Explore Features <i class="fas fa-arrow-right"></i></a>
+                    <a href="#" class="btn btn-outline">Documentation</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--  FEATURES SECTION  -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Key Technologies</span>
+                <h2>Modern Tools for <span>Responsive Design</span></h2>
+                <p>Build fluid layouts that work everywhere</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Mobile-First</h3>
+                    <p>Design for small screens first, then scale up using media queries. Better performance and user
+                        experience.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-arrows-alt"></i>
+                    </div>
+                    <h3>Flexbox</h3>
+                    <p>One-dimensional layout specialist for perfect spacing, alignment, and distribution of items.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-th"></i>
+                    </div>
+                    <h3>CSS Grid</h3>
+                    <p>Two-dimensional architect for complex layouts. Control rows and columns simultaneously.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-text-height"></i>
+                    </div>
+                    <h3>Fluid Typography</h3>
+                    <p><code>clamp()</code> function for text that scales beautifully across all devices.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--  BREAKPOINTS SECTION  -->
+    <section class="breakpoints" id="breakpoints">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">CSS Media Queries</span>
+                <h2>Breakpoints are <span>Bridges, Not Fences</span></h2>
+                <p>Connecting every device seamlessly</p>
+            </div>
+            <div class="breakpoints-grid">
+                <div class="breakpoint-card">
+                    <div class="breakpoint-icon">
+                        <i class="fas fa-mobile"></i>
+                    </div>
+                    <h3>Mobile</h3>
+                    <div class="breakpoint-range">0px - 767px</div>
+                    <p>Default mobile-first design. Single column layout, vertical navigation.</p>
+                    <div class="breakpoint-tag">Default</div>
+                </div>
+                <div class="breakpoint-card">
+                    <div class="breakpoint-icon">
+                        <i class="fas fa-tablet-alt"></i>
+                    </div>
+                    <h3>Tablet</h3>
+                    <div class="breakpoint-range">768px - 1023px</div>
+                    <p>2-column layouts, horizontal navigation, larger touch targets.</p>
+                    <div class="breakpoint-tag">@media (min-width: 768px)</div>
+                </div>
+                <div class="breakpoint-card">
+                    <div class="breakpoint-icon">
+                        <i class="fas fa-desktop"></i>
+                    </div>
+                    <h3>Desktop</h3>
+                    <div class="breakpoint-range">1024px - 1399px</div>
+                    <p>4-column layouts, full navigation, enhanced spacing.</p>
+                    <div class="breakpoint-tag">@media (min-width: 1024px)</div>
+                </div>
+                <div class="breakpoint-card">
+                    <div class="breakpoint-icon">
+                        <i class="fas fa-tv"></i>
+                    </div>
+                    <h3>Large Desktop</h3>
+                    <div class="breakpoint-range">1400px+</div>
+                    <p>Max-width container, optimal reading experience.</p>
+                    <div class="breakpoint-tag">@media (min-width: 1400px)</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--  CONTACT SECTION  -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-card">
+                <div class="contact-info">
+                    <h3>Get in <span>Touch</span></h3>
+                    <p>Ready to build responsive websites? Let's connect!</p>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Greater Lucknow, India</li>
+                        <li><i class="fas fa-phone"></i> +91 89330 06408</li>
+                        <li><i class="fas fa-envelope"></i> decodelabs.tech@gmail.com</li>
+                    </ul>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                        <textarea rows="4" placeholder="Your Message"></textarea>
+                        <button type="submit" class="btn btn-primary">Send Message <i
+                                class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--  FOOTER  -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>Decode<span>Labs</span></h3>
+                    <p>Frontend Development Project 2</p>
+                </div>
+
+                <div class="footer-copyright">
+                    <p>© 2025 DecodeLabs. All Rights Reserved.</p>
+                    <p>Designed & Developed for Internship Task Submission</p>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
